@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://event.chef-shlomieliya.co.il/sitemap.xml
